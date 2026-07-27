@@ -1,0 +1,81 @@
+html, body {
+    
+    padding: 0;
+    width: 375px;
+    margin: 0 auto;
+    font-family: "Source Sans 3", sans-serif;
+}
+header img{
+    width: 120px;
+}
+header{
+    height: 67px;
+    border-bottom: 1px solid #C6C6C6;
+}
+
+.post{
+    margin:30px 0px;
+    border-bottom: 10px solid #EDEDED;
+}
+
+.user-info{
+    width: 348px;
+    height:48px;
+    display: flex;
+    align-items: center;
+    gap: 10px;  
+    
+}
+
+.profile-pic{
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+}
+
+.user-text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+h1{
+    font-size: 0.87rem;
+    margin: 0;
+}
+
+p{
+    font-size: 0.85rem;
+    margin: 0;
+}
+
+.post-image{
+    width: 375px;
+    height: 375px;
+}
+
+.icon{
+    width: 24px;
+    height: 24px;
+    margin: 3px;
+}
+
+.post-actions{
+    padding:10px 12px;
+    display: flex;
+    gap: 12px;
+}
+
+.post-info{
+    padding: 8px 12px;
+}
+
+
+
+.username, .likes{
+    font-weight: 700;
+}
+
+.likes{
+    margin-bottom: 10px;
+}
